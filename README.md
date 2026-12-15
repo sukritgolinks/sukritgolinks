@@ -39,12 +39,12 @@
   <a href="https://www.gosearch.ai"><img src="https://img.shields.io/badge/GoSearch-7C5CFF?style=for-the-badge&logoColor=white" /></a>
 </p>
 
-### 🐍 Contributions
+### 🏙️ Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-purple-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-purple-light.svg" />
+  <img alt="3D skyline of my contributions" src="./profile-3d-contrib/profile-purple-light.svg" />
 </picture>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=sukritgolinks&color=7C5CFF&style=flat-square&label=profile+views" alt="profile views" /></p>
