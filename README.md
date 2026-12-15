@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/sukritgolinks">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C5CFF&center=true&vCenter=true&width=560&lines=Full-stack+engineer+%40+GoLinks;Building+GoSearch+%E2%80%94+AI+enterprise+search;React+%E2%80%A2+PHP+%E2%80%A2+LLM+agents" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C5CFF&center=true&vCenter=true&width=560&lines=AI+Product+Manager+%40+GoLinks;PM+who+ships+code;Building+GoSearch+%E2%80%94+AI+enterprise+search" alt="Typing intro" />
   </a>
 </p>
 
@@ -10,9 +10,9 @@
 
 ### 🚀 What I'm up to
 
-- 🔎 Building **[GoSearch](https://www.gosearch.ai)**: enterprise search and GoAI, the assistant that answers from all of a company's tools
-- 🤖 Working on agents, workflows and scheduled tasks that run on their own
-- 🧩 Shipping across the stack, from React UI to PHP APIs to the search pipeline
+- 🧭 Product manager for **[GoSearch](https://www.gosearch.ai)**: AI enterprise search, plus GoAI, the assistant that answers from all of a company's tools
+- 🤖 Shaping agents, workflows and scheduled tasks that run on their own
+- 💻 PM who codes: I prototype ideas and ship features myself, from React UI to PHP APIs
 
 ### 🛠️ Tools I use
 
@@ -38,5 +38,13 @@
   <a href="https://www.golinks.io"><img src="https://img.shields.io/badge/GoLinks-0B5FFF?style=for-the-badge&logoColor=white" /></a>
   <a href="https://www.gosearch.ai"><img src="https://img.shields.io/badge/GoSearch-7C5CFF?style=for-the-badge&logoColor=white" /></a>
 </p>
+
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/sukritgolinks/sukritgolinks/output/github-snake.svg" />
+</picture>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=sukritgolinks&color=7C5CFF&style=flat-square&label=profile+views" alt="profile views" /></p>
