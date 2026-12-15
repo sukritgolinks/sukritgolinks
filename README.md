@@ -1,0 +1,42 @@
+<h1 align="center">Hey, I'm Sukrit 👋</h1>
+
+<p align="center">
+  <a href="https://github.com/sukritgolinks">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C5CFF&center=true&vCenter=true&width=560&lines=Full-stack+engineer+%40+GoLinks;Building+GoSearch+%E2%80%94+AI+enterprise+search;React+%E2%80%A2+PHP+%E2%80%A2+LLM+agents" alt="Typing intro" />
+  </a>
+</p>
+
+---
+
+### 🚀 What I'm up to
+
+- 🔎 Building **[GoSearch](https://www.gosearch.ai)**: enterprise search and GoAI, the assistant that answers from all of a company's tools
+- 🤖 Working on agents, workflows and scheduled tasks that run on their own
+- 🧩 Shipping across the stack, from React UI to PHP APIs to the search pipeline
+
+### 🛠️ Tools I use
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vespa-1A2B3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+</p>
+
+### 📫 Find me
+
+<p>
+  <a href="https://www.golinks.io"><img src="https://img.shields.io/badge/GoLinks-0B5FFF?style=for-the-badge&logoColor=white" /></a>
+  <a href="https://www.gosearch.ai"><img src="https://img.shields.io/badge/GoSearch-7C5CFF?style=for-the-badge&logoColor=white" /></a>
+</p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=sukritgolinks&color=7C5CFF&style=flat-square&label=profile+views" alt="profile views" /></p>
