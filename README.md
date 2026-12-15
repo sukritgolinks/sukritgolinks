@@ -14,6 +14,10 @@
 - 🤖 Shaping agents, workflows and scheduled tasks that run on their own
 - 💻 PM who codes: I prototype ideas and ship features myself, from React UI to PHP APIs
 
+### 🧪 Side projects
+
+- **[prd-lint](https://github.com/sukritgolinks/prd-lint)**: a linter for product specs. It flags vague language, goals you can't measure, missing sections and leftover TODOs, and `--ai` adds a review from Claude. TypeScript CLI.
+
 ### 🛠️ Tools I use
 
 <p>
