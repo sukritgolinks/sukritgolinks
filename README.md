@@ -10,13 +10,9 @@
 
 ### 🚀 What I'm up to
 
-- 🧭 Product manager for **[GoSearch](https://www.gosearch.ai)**: AI enterprise search, plus GoAI, the assistant that answers from all of a company's tools
-- 🤖 Shaping agents, workflows and scheduled tasks that run on their own
-- 💻 PM who codes: I prototype ideas and ship features myself, from React UI to PHP APIs
-
-### 🧪 Side projects
-
-- **[prd-lint](https://github.com/sukritgolinks/prd-lint)**: a linter for product specs. It flags vague language, goals you can't measure, missing sections and leftover TODOs, and `--ai` adds a review from Claude. TypeScript CLI.
+- 🔎 Product manager for **[GoSearch](https://www.gosearch.ai)**, AI search across all of a company's apps
+- 🤖 Working on GoAI agents, workflows and scheduled tasks that get work done on their own
+- 💻 PM who codes: I prototype ideas and ship them myself, from the React UI to the PHP API
 
 ### 🛠️ Tools I use
 
